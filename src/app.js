@@ -184,7 +184,7 @@ function showError(msg) { $("error").textContent = msg; }
 
 function renderGroups(groups) {
   $("groups").replaceChildren(...groups.map((g, i) => el("div", { className: "card" },
-    el("h2", { textContent: `Group ${i + 1} · ${g.length}` }),
+    el("h2", { textContent: `Group ${i + 1} (${g.length} Members)` }),
     el("ul", {}, ...g.map((p) => el("li", {}, el("span", { className: `dot ${p.gender}`, title: p.gender || "unspecified" }), p.name))))));
 }
 
